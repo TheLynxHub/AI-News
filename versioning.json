@@ -2,38 +2,30 @@
   "versions": [
     {
       "version": "0.10.3",
-      "commit": "28a203b",
       "engines": {
         "extensionApi": "^2.2.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.10.2",
-      "commit": "ca2279f",
       "engines": {
         "extensionApi": "^2.2.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.10.1",
-      "commit": "6ba2b6d",
       "engines": {
         "extensionApi": "^2.2.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.10.0",
-      "commit": "60d80e5",
       "engines": {
         "extensionApi": "^2.2.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     }
   ],
